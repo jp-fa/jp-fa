@@ -75,6 +75,7 @@ O projeto consiste em um jogo de investigação no qual o jogador explora ambien
 
 ---
 
+
 ## 📫 Onde me encontrar
 
 <p align="left">
@@ -84,8 +85,7 @@ O projeto consiste em um jogo de investigação no qual o jogador explora ambien
   <a href="https://www.linkedin.com/in/joaopedro-arceli/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-</p>
-
-<p align="center">
-  <i>Build · Learn · Improve 🚀</i>
+  <a href="mailto:joaopedroarceli625@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 </p>
