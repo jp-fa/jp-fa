@@ -54,11 +54,9 @@ Projeto acadêmico desenvolvido em Python, com foco em lógica de programação 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jp-fa&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jp-fa&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+  <img src="https://github-stats-extended.vercel.app/api?username=jp-fa&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=jp-fa&layout=compact&theme=tokyonight&hide_border=true" height="180" />
 </p>
-
----
 
 ## 📫 Onde me encontrar
 
