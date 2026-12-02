@@ -1,4 +1,5 @@
- <p align="center">
+
+<p align="center">
   <img src="./banner-github.png" width="100%" alt="Banner João Pedro" />
 </p>
 
@@ -42,13 +43,24 @@
 
 ### 🕵️ CyberQuest — O Protocolo ORÁCULO
 
-Projeto acadêmico desenvolvido em Python, com foco em lógica de programação e organização de código.
+Projeto acadêmico desenvolvido em equipe utilizando Python, com foco em lógica de programação, organização de código e desenvolvimento de sistemas interativos.
 
-- Sistema de investigação interativo.
-- Personagens, diálogos e escolhas.
-- Utilização de listas, funções e estruturas condicionais.
-- Organização modular do projeto.
-- Salvamento de progresso utilizando JSON.
+O projeto consiste em um jogo de investigação no qual o jogador explora ambientes, conversa com personagens, coleta documentos e toma decisões que influenciam o desenvolvimento da história.
+
+**Principais funcionalidades:**
+- Sistema de investigação com múltiplos capítulos.
+- Diálogos e interações com personagens.
+- Sistema de confiança baseado nas escolhas do jogador.
+- Coleta e entrega de documentos durante a investigação.
+- Salvamento e recuperação do progresso utilizando JSON.
+- Diferentes possibilidades de encerramento da história.
+
+**Conhecimentos aplicados:**
+- Python e lógica de programação.
+- Funções, listas e estruturas condicionais.
+- Organização modular do código.
+- Manipulação de arquivos JSON.
+- Desenvolvimento e integração de funcionalidades em equipe.
 
 🔗 [Acessar repositório CyberQuest](https://github.com/jp-fa/Cyber-Quest)
 
