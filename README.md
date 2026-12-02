@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="./banner-github.png" width="100%" alt="Banner João Pedro" />
+</p>
+
+---
+
 # 👋 Olá, eu sou João Pedro!
 
 ### 🎓 Estudante de Engenharia de Software | PUCPR
