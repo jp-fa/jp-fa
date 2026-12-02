@@ -60,7 +60,14 @@ Projeto acadêmico desenvolvido em Python, com foco em lógica de programação 
 
 ## 📫 Onde me encontrar
 
-- 💻 GitHub: [@jp-fa](https://github.com/jp-fa)
+<p align="left">
+  <a href="https://github.com/jp-fa" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="COLOQUE_SEU_LINKEDIN_AQUI" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
 ---
 
