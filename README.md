@@ -27,7 +27,13 @@ Tenho direcionado meus estudos para a área de **Quality Assurance (QA)**, busca
 
 ## 🛠️ Tecnologias e ferramentas
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,git,github,html,css,vscode](https://skillicons.dev/icons?i=python,git,github,html,css,vscode)" /> \</p>
+
+## 🛠️ Tecnologias e ferramentas
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,git,github,html,css,vscode" alt="Tecnologias e ferramentas" />
+</p>
+
 
 ## 🚀 Projeto em destaque
 
