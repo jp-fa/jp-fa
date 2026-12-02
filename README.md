@@ -1,59 +1,56 @@
-<p align="center">
+ <p align="center">
   <img src="./banner-github.png" width="100%" alt="Banner João Pedro" />
 </p>
 
----
+<h1 align="center">Olá! Eu sou o João Pedro 👋</h1>
 
-# 👋 Olá, eu sou João Pedro!
+<p align="center">
+  🎓 Estudante de Engenharia de Software na PUCPR
+  <br>
+  🔍 Interessado em QA, Testes de Software e Desenvolvimento
+</p>
 
-### 🎓 Estudante de Engenharia de Software | PUCPR
-
-Sou estudante de Engenharia de Software, interessado em tecnologia, qualidade de software e desenvolvimento de soluções.
-
-Tenho direcionado meus estudos para a área de **Quality Assurance (QA)**, buscando desenvolver conhecimentos em testes de software, automação e boas práticas de desenvolvimento.
+<p align="center">
+  <img src="./nave-espacial.gif" width="380" alt="Nave espacial pixel art atravessando o espaço" />
+</p>
 
 ---
 
 ## 👨‍💻 Sobre mim
 
-- 🎓 Graduando em Engenharia de Software na PUCPR.
-- 🔍 Interesse em Quality Assurance e Testes de Software.
+- 🎓 Cursando Engenharia de Software na PUCPR.
 - 🐍 Estudando Python e lógica de programação.
-- 🧪 Aprendendo fundamentos de testes e qualidade de software.
-- 🚀 Desenvolvendo projetos acadêmicos e pessoais.
-- 🎯 Em busca de uma oportunidade para iniciar minha carreira na área de tecnologia.
+- 🔍 Desenvolvendo conhecimentos em QA e Testes de Software.
+- 💻 Explorando desenvolvimento, automação e qualidade de software.
+- 🚀 Buscando oportunidades para crescer na área de tecnologia.
 
 ## 📚 Atualmente estudando
 
 - Python
-- Lógica de programação
-- Fundamentos de QA
-- Testes de Software
+- Lógica de Programação
+- Fundamentos de QA e Testes de Software
 - Git e GitHub
-
+- Automação de Testes
 
 ## 🛠️ Tecnologias e ferramentas
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,git,github,html,css,vscode" alt="Tecnologias e ferramentas" />
+  <img src="https://skillicons.dev/icons?i=python,git,github,html,css,vscode" />
 </p>
-
 
 ## 🚀 Projeto em destaque
 
-### 🔹 CyberQuest — O Protocolo ORÁCULO
+### 🕵️ CyberQuest — O Protocolo ORÁCULO
 
-Projeto acadêmico desenvolvido em Python, com foco em lógica de programação e desenvolvimento de uma experiência interativa de investigação.
+Projeto acadêmico desenvolvido em Python, com foco em lógica de programação e organização de código.
 
-**Principais conceitos utilizados:**
+- Sistema de investigação interativo.
+- Personagens, diálogos e escolhas.
+- Utilização de listas, funções e estruturas condicionais.
+- Organização modular do projeto.
+- Salvamento de progresso utilizando JSON.
 
-- 🐍 Programação em Python.
-- 🧠 Estruturas condicionais e de repetição.
-- 📦 Listas, funções e organização modular.
-- 💾 Persistência de dados utilizando arquivos JSON.
-- 🔍 Sistema de investigação, personagens e escolhas.
-
-🔗 [Acessar repositório no GitHub](https://github.com/jp-fa/Cyber-Quest)
+🔗 [Acessar repositório CyberQuest](https://github.com/jp-fa/Cyber-Quest)
 
 ---
 
@@ -63,6 +60,8 @@ Projeto acadêmico desenvolvido em Python, com foco em lógica de programação 
   <img src="https://github-stats-extended.vercel.app/api?username=jp-fa&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=jp-fa&layout=compact&theme=tokyonight&hide_border=true" height="180" />
 </p>
+
+---
 
 ## 📫 Onde me encontrar
 
@@ -75,6 +74,6 @@ Projeto acadêmico desenvolvido em Python, com foco em lógica de programação 
   </a>
 </p>
 
----
-
-⭐ Obrigado pela visita ao meu perfil!
+<p align="center">
+  <i>Build · Learn · Improve 🚀</i>
+</p>
