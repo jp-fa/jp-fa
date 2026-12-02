@@ -25,8 +25,6 @@ Tenho direcionado meus estudos para a área de **Quality Assurance (QA)**, busca
 - Testes de Software
 - Git e GitHub
 
-## 🛠️ Tecnologias e ferramentas
-
 
 ## 🛠️ Tecnologias e ferramentas
 
